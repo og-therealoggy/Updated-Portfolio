@@ -1,0 +1,23 @@
+# robots.txt for Gaurav Kumar Portfolio
+User-agent: *
+Allow: /
+Disallow: /api
+Disallow: /*.json$
+Disallow: /admin
+Disallow: /private
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+Allow: /*.js$
+Allow: /*.css$
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://gauravkumar.online/sitemap.xml
