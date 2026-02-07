@@ -74,8 +74,8 @@ export const Navbar = () => {
             <div className="hidden md:flex items-center gap-4">
               <ThemeToggle />
               <motion.a
-                href="/resume.pdf"
-                download
+                href="/resumeGaurav.pdf"
+                download="resumeGaurav.pdf"
                 className="btn-outline text-sm"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
@@ -123,8 +123,8 @@ export const Navbar = () => {
                 </button>
               ))}
               <a
-                href="/resume.pdf"
-                download
+                href="/resumeGaurav.pdf"
+                download="resumeGaurav.pdf"
                 className="btn-outline text-sm w-fit mt-2"
               >
                 <FileDown className="h-4 w-4" />
