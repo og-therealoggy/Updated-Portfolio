@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { ExternalLink, Github, X } from "lucide-react";
+import { ChevronDown, ChevronUp, ExternalLink, Github, X } from "lucide-react";
 import { projectsAPI } from "@/services/api";
 import { LoadingSkeleton } from "./LoadingStates";
 
@@ -201,7 +201,6 @@ export const Projects = () => {
               onClick={() => {
                 setShowAll(!showAll);
                 if (showAll) {
-                  // Scroll to projects section when showing less
                   document.getElementById("projects")?.scrollIntoView({
                     behavior: "smooth",
                     block: "start",
@@ -213,24 +212,12 @@ export const Projects = () => {
               {showAll ? (
                 <>
                   Show Less
-                  <motion.span
-                    initial={{ rotate: 180 }}
-                    animate={{ rotate: 0 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    ↑
-                  </motion.span>
+                  <ChevronUp />
                 </>
               ) : (
                 <>
                   Show More
-                  <motion.span
-                    initial={{ rotate: 0 }}
-                    animate={{ rotate: 180 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    ↓
-                  </motion.span>
+                  <ChevronDown />
                 </>
               )}
             </button>
